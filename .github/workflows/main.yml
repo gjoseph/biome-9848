@@ -1,0 +1,13 @@
+name: Reproduce biome#9848
+
+on:
+  push:
+    branches: "*"
+  workflow_dispatch:
+
+jobs:
+  reproduce:
+    name: Reproduce biome#9848
+    runs-on: ubuntu-latest
+    steps:
+      - run: npx @biomejs/biome lint
