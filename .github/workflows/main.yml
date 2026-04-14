@@ -10,5 +10,7 @@ jobs:
     name: Reproduce biome#9848
     runs-on: ubuntu-latest
     steps:
+      - run: pwd
+      - run: ls -al
       - run: npx @biomejs/biome rage
       - run: npx @biomejs/biome lint --verbose
